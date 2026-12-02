@@ -126,3 +126,28 @@
 	- 蒙绪培：PPT 制作
 	- 罗先贞：第二部分 AI 协作科学家讲解
 	- 夏鑫：第三、四部分智能体实验室、局限与总结讲解
+- Appendix B（第 23 组）：AI Agentic Interactions - From GUI to Real-World Environment 智能体交互：从图形界面到真实世界环境
+	- 刘瑞：前半部分讲解，负责语言智能体、图书馆预约、函数调用与 MCP，并绘制泳道图
+	- 徐哲：后半部分讲解，负责教室投影、自动驾驶、Vibe Coding 和总结
+	- 崔钊炜：搜集资料，梳理教材章节，整理预约截图和案例材料
+	- 陈国芳：制作 PPT，编排页面，整理教学伪代码
+- Appendix C（第 24 组）：Quick Overview of Agentic Frameworks 智能体设计与开发框架速览
+	- 田力：研读内容并汇报前两部分
+	- 黄猛：研读内容并汇报后两部分
+	- 任为：查找资料，制作前两部分 PPT
+	- 彭丽：查找资料，选定 PPT 框架，制作、修改并整合全稿，统筹与开场
+	- 王天旭：查找资料，制作后两部分 PPT
+- Appendix D（第 25 组）：Building an Agent with AgentSpace (online only) 使用 AgentSpace 构建智能体（仅在线）
+	- 邱泓：统筹内容、撰写讲稿并主讲
+	- 黄传辉：阅读文献，提炼汇报重点
+	- 刘树林：梳理构建步骤与主要机制
+	- 叶晨宇：整理图片与原文截图
+	- 段亚君：检查排版与错字
+- Appendix E（第 26 组）：AI Agents on the CLI 命令行上的智能体
+	- 田耀辉：课题汇报主讲，课件署名汇报人
+- Appendix G（第 28 组）：Coding Agents 编程智能体
+	- 令狐俊杰：PPT 制作、课程讲解
+	- 吴先帅：PPT 制作、讲稿修订
+	- 刘正茂：讲稿修订、参与试讲
+	- 夏景琦：课堂流程设计
+	- 吴梦成：课程材料收集
