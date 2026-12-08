@@ -145,6 +145,11 @@
 	- 段亚君：检查排版与错字
 - Appendix E（第 26 组）：AI Agents on the CLI 命令行上的智能体
 	- 田耀辉：课题汇报主讲，课件署名汇报人
+- Appendix F（第 27 组）：Under the Hood - An Inside Look at the Agent's Reasoning Engines 幕后揭秘：智能体推理引擎内窥
+	- 周壮：主讲人，负责课堂讲解与讨论主持
+	- 黄成荣：技术基础，负责注意力、生成与对齐原理梳理
+	- 皮火承：智能体架构，负责任务分解与工具反馈案例设计
+	- 卢卓霖：模型比较，负责六份自述对照与原文核查
 - Appendix G（第 28 组）：Coding Agents 编程智能体
 	- 令狐俊杰：PPT 制作、课程讲解
 	- 吴先帅：PPT 制作、讲稿修订
